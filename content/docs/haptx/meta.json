@@ -1,0 +1,6 @@
+{
+  "title": "HaptX Glove",
+  "icon": "Hand",
+  "root": true,
+  "pages": ["..."]
+}
