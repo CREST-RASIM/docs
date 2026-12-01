@@ -1,3 +1,4 @@
-[submodule "/home/time/GitHub/timeworn/crest-rasm/content"]
-	path = /home/time/GitHub/timeworn/crest-rasm/content
+[submodule "content"]
+	path = content
 	url = https://github.com/CREST-RASIM/docs-content
+	branch = main
