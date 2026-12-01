@@ -1,0 +1,14 @@
+{
+  "title": "Epson",
+  "icon": "Hand",
+  "root": true,
+  "pages": [
+    "index",
+    "setup",
+    "--- Guides---",
+    "...guides",
+    "---Resources---",
+    "[example link](https://example.com)",
+    "..."
+  ]
+}
