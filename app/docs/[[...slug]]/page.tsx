@@ -59,9 +59,7 @@ export async function generateMetadata(props: PageProps<"/docs/[[...slug]]">): P
   const page = source.getPage(params.slug);
   if (!page) notFound();
 
-  const path = findPath(source.getPageTree().children, (node) =>
-    node.type === "page" && node.url === page.url
-  );
+  const path = findPath(source.getPageTree().children, (node) => node.type === "page" && node.url === page.url);
   const root = path?.findLast((node) => node.type === "folder" && node.root);
   const documentation = root?.type === "folder" ? source.getNodeMeta(root)?.data.title : undefined;
 
